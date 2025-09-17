@@ -1,0 +1,89 @@
+Human Resource Management System
+
+Human Resource Management Information System (HRMIS) is Centralized Real Time System. 
+It provides a comprehensive integrated solution for all HR functional units thereby 
+increasing the organizational performance and proper coordination between different units. 
+It captures whole service life cycle of an employee from his/her appointment to the termination of
+service due to retirement or any other reasons. 
+The system stands as a robust, real time and strategic portal in the organization to facilitate the decision
+ making capability of the different hierarchy levels i.e. top level management, middle level management and operational management. 
+The core competences of the organization are also determined by the accuracy in the decision making of “Right People at the Right Time for the Right Job”;
+ Hence HRMIS being as an employee centric system helps in maintaining such accuracy.  
+
+Some of the Features (but not limited to) are as follows : 
+
+Personnel Information System: 
+1.	Staff Personal Information (name, age, marital status, date of birth, address, contact no., email address, educational details, work experiences, Family details etc)	   
+2.	Staff Official Information (Designation, Employment Status, grade,  benefits, place of work, , training details, awards, punishment, etc and Photo and Signature of Staff can also be uploaded)	   
+3.	Resigned / Retired Staff Information Database	   
+4.	Database of Employees under Service Bond and Duration of Bond (Directly link while doing resignation settlement)
+5.	Service History 
+i. Appointment ii. Transfer iii. Promotion  iv. Last  Promotion date etc.
+6.	Education Detail
+7.	Training Detail 
+8.	Award / Punishment Detail
+9.	Retirement Detail
+10.	Past service information.
+11.	Employee Self Service Portal (Leave application / Attendance Record / view profile etc). 
+12.	Employee Resource Planning (Darbandi)
+  
+
+Attendance / Leave and Payroll:
+1.	Payroll System including insurance, bonus , allowance, pension, gratuity, tax calculation, PF, CIT calculation etc.
+2.	Complete Tax calculation / reports as per government regulations.
+3.	Payroll System and All calculation related parts	   
+4.	Salary Calculation 	   
+5.	PF and CIT  (Retirement Fund).	  	   
+6.	Dashain Allowance	   
+7.	Leave Fare Allowance	   
+8.	Loan Calculation and Database (personal, home, bike)	   
+9.	Advances	   
+10.	Overtime (normal, holiday, evening). Also Manual Overtime entry 
+11.	Different types of allowances entry ( Regular / Non Regular etc)	   
+12.	Insurance Database maintenance	 
+13.	Other deductions (like donation, deduction to employment fund)	   
+14.	Tax exemption items	   
+15.	Back dated adjustment (due to promotion, salary increment, appraisal, changes due to change in policies) as and when required	
+16.	Different types of Reports related to Payroll and Tax   
+17.	Attendance System & Leave Management.
+18.	Attendance Record by Proximity Card / Biometric Devices
+19.	Shift Scheduling
+20.	Various MIS reports
+21.	Automatic / Manual Data Back up system
+22.	Staff Duty Roaster ( Department wise e.g. IT and Card Dept)	 
+23.	Resignation Settlement Calculation	   
+24.	Attendance System- Linking with present attendance system, i.e. RMS	   
+25.	Leave management through web.	   
+26.	Leave Calculation and its Database.. 	   
+
+
+Employee Portal (web)
+       
+1.	Employee own personnel information (view only).
+2.	Leave Apply through web portal
+3.	OT Apply
+4.	Leave recommend, sanction through web portal and email notifications.
+5.	Leave Balance
+6.	Leave Reports
+7.	Attendance Record view.
+8.	Can view his / her own Pay-Slip and Tax – Slip.
+9.	Messaging System.
+10.	Change Password.
+
+
+                
+
+
+Some of the Clientele Using HRIS system
+
+1.	BP Koirala Institute of Health Science , Dharan
+2.	Unilever Nepal , Basamadi, Hetauda
+3.	Global Bank Limited.
+4.	Bank Of Kathamndu
+5.	Lumbini Bank
+6.	Bank Of Asia
+7.	Nepal Electricity Authority
+8.	APCA House
+9.	NMB Bank
+10.	Nepal Bank Limited.
+11.	Sunrise Bank Limited.
