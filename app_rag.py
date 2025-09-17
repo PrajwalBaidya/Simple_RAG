@@ -11,7 +11,7 @@ from langchain.chains import RetrievalQA
 from transformers import pipeline
 import torch
 import tempfile
-import os
+#import os
 
 st.set_page_config(page_title="📄 Document Q&A", layout="centered")
 st.title("📄 Document Q&A with Hugging Face + LangChain")
